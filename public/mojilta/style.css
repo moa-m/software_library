@@ -236,15 +236,18 @@ h1 {
     font-size: 0.8125rem;
 }
 
-.hero-actions {
+.hero-actions,
+.store-actions {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px 24px;
+    gap: 8px 16px;
+}
+
+.hero-actions {
     margin-top: 32px;
 }
 
-.hero-actions .button,
 .hero-actions .text-link {
     margin-top: 0;
 }
@@ -253,10 +256,9 @@ h1 {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 16px;
     min-height: 48px;
     max-width: 100%;
-    margin-top: 32px;
     padding: 8px 24px;
     border: 1px solid var(--accent);
     border-radius: 4px;
@@ -681,7 +683,8 @@ h2 {
     font-size: 2rem;
 }
 
-.closing .button {
+.closing .store-actions {
+    justify-content: center;
     margin-top: 28px;
 }
 
