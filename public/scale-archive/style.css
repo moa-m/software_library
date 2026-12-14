@@ -41,21 +41,18 @@ h1 span { display: block; white-space: nowrap; }
 .release-note { margin: 12px 0 0 20px; color: var(--color-muted); font-size: 15px; }
 .hero-visual { position: absolute; right: 0; top: 56px; bottom: 40px; width: 62%; }
 .hero-specimen { position: absolute; width: 92%; right: 40px; bottom: 10px; object-fit: contain; }
-.detail-image-frame { position: absolute; top: 0; right: 0; width: 42%; aspect-ratio: 450 / 780; overflow: hidden; border-radius: 9px; box-shadow: 0 8px 24px #181a161a; background: var(--color-dark); }
-.detail-image-frame img { width: 100%; }
+.detail-mock { position: absolute; top: 0; right: 0; width: 38%; filter: drop-shadow(0 16px 24px #181a1629); }
 .specimen-label { position: absolute; left: 0; bottom: 6px; padding-left: 16px; border-left: 4px solid var(--color-gold); font-size: 17px; font-weight: 700; line-height: 1.5; }
 .specimen-label span { display: block; }
 .specimen-label [lang] { font-family: Georgia, "Times New Roman", serif; font-size: 20px; letter-spacing: 0.12em; font-weight: 400; }
 .hero-image-note { position: absolute; right: 0; top: calc(100% - 16px); color: var(--color-muted); font-size: 12px; }
-.records-section { display: grid; grid-template-columns: 0.95fr 0.7fr 1.35fr; align-items: start; gap: 32px; padding-block: 64px; }
+.records-section { display: grid; grid-template-columns: 0.9fr 1fr 1fr; align-items: start; gap: 32px; padding-block: 64px; }
 .records-copy p { margin-top: 28px; font-size: 17px; }
 .records-copy h2 { font-size: clamp(28px, 3.4vw, 48px); }
-.calendar-image-frame { overflow: hidden; border-radius: 8px; background: var(--color-dark); }
-.calendar-image-frame img { width: 100%; }
+.phone-mock { width: 100%; -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent); mask-image: linear-gradient(to bottom, #000 80%, transparent); }
 figcaption { color: var(--color-muted); font-size: 13px; line-height: 1.7; }
 .calendar-figure figcaption { margin-top: 12px; }
 .image-link { display: flex; align-items: center; min-height: 44px; width: fit-content; font-size: 14px; font-weight: 400; }
-.weight-figure > img { width: 100%; border-radius: 8px; }
 .weight-figure figcaption { margin-top: 20px; color: var(--color-ink); font-size: 19px; font-weight: 700; }
 .weight-figure figcaption span { display: block; margin-top: 6px; font-size: 14px; font-weight: 400; }
 .weight-figure figcaption small { display: block; margin-top: 6px; color: var(--color-muted); font-size: 12px; font-weight: 400; }
@@ -106,9 +103,9 @@ figcaption { color: var(--color-muted); font-size: 13px; line-height: 1.7; }
     .hero-visual { top: 56px; width: 60%; }
     .hero-specimen { right: 20px; bottom: 80px; }
     .specimen-label { left: 19%; }
-    .detail-image-frame { width: 42%; }
+    .detail-mock { width: 38%; }
     .button { min-width: 260px; margin-top: 48px; }
-    .records-section { grid-template-columns: 1fr 0.75fr 1.35fr; gap: 24px; }
+    .records-section { gap: 24px; }
     .records-copy p { font-size: 16px; }
     .records-copy h2 { font-size: 28px; }
     .daily-section, .faq-section { gap: 40px; }
@@ -133,16 +130,15 @@ figcaption { color: var(--color-muted); font-size: 13px; line-height: 1.7; }
     .release-note { font-size: 14px; }
     .hero-visual { position: relative; top: auto; right: auto; bottom: auto; width: 100%; height: auto; aspect-ratio: 1 / 1.05; margin-top: 24px; }
     .hero-specimen { bottom: 40px; right: 4%; width: 100%; }
-    .detail-image-frame { width: 40%; top: 0; }
+    .detail-mock { width: 46%; top: 0; }
     .specimen-label { left: 8%; bottom: 16px; font-size: 14px; padding-left: 12px; }
     .specimen-label [lang] { font-size: 15px; }
     .hero-image-note { top: auto; bottom: -12px; font-size: 11px; }
-    .records-section { grid-template-columns: 1fr 1.3fr; gap: 28px 20px; padding-block: 40px; }
+    .records-section { grid-template-columns: 1fr 1fr; gap: 28px 20px; padding-block: 40px; }
     .records-copy { grid-column: 1 / -1; }
     h2 { font-size: 28px; }
     .records-copy p { margin-top: 20px; }
     .records-copy p:last-child { margin-top: 12px; }
-    .calendar-figure { max-width: 260px; }
     .calendar-figure figcaption { font-size: 11px; }
     .weight-figure figcaption { margin-top: 14px; font-size: 17px; }
     .weight-figure figcaption span { font-size: 13px; }
@@ -170,8 +166,7 @@ figcaption { color: var(--color-muted); font-size: 13px; line-height: 1.7; }
 
 @media (max-width: 480px) {
     .records-section { grid-template-columns: 1fr; }
-    .calendar-figure { width: 64%; max-width: 240px; margin-inline: auto; }
-    .weight-figure { width: 100%; }
+    .calendar-figure, .weight-figure { width: 100%; max-width: 300px; margin-inline: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -13,6 +13,11 @@
 | `../../img/ball-python.webp` | 組み合わせ参照から、個体写真のみをImage Genで個別生成。透過、1448 × 1086px。 |
 | `../../img/weight-chart.webp` | 1案目を参照しImage Genで個別生成。1200 × 800px。開発中の画面イメージ・サンプルデータ。 |
 | `../../img/calendar.webp` | 既存カレンダーと採用案を参照しImage Genで個別生成。800 × 960px。開発中の画面イメージ。 |
+| `../../img/mock-animal-detail.webp` | `animal-detail.webp` をiPhone端末枠に合成したLP掲載用モック。ステータスバーとホームインジケーターを追加し、概要と下部ナビゲーションを1画面に収めた。720 × 1478px。 |
+| `../../img/mock-calendar.webp` | `calendar.webp` をiPhone端末枠に合成し、画面上部で切り出したモック。720 × 1027px。 |
+| `../../img/mock-weight-chart.webp` | `weight-chart.webp` をiPhone端末枠に合成し、画面上部で切り出したモック。720 × 669px。 |
+
+端末枠モックは `prepare-mockups.cjs`（sharp、product-designテンプレートの `iphone/Bezel.png` とステータスアイコンを使用）で再生成できる。元の画面イメージは「大きく見る」リンク先として残す。
 
 画像生成は組み込みImage Genを使用。CLI/APIキーは使用していない。配信用素材はすべてプロジェクト内に保存し、cwebpで圧縮した。追加の外部CDN・JavaScript・フォント依存はない。
 
